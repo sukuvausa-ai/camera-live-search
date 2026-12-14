@@ -1,0 +1,6 @@
+
+com.textfinder.app.TextFinderTest:.................
+
+Time: 46.962
+
+OK (17 tests)
